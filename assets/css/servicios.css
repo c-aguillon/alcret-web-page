@@ -1,0 +1,85 @@
+/* ========================================
+   Página de Servicios
+   ======================================== */
+
+.page-hero {
+  background: linear-gradient(135deg, var(--color-dark), #1a1a2e);
+  padding: 8rem 0 4rem;
+  text-align: center;
+  color: var(--color-white);
+}
+
+.page-hero h1 {
+  color: var(--color-white);
+  margin-bottom: 1rem;
+}
+
+.page-hero p {
+  font-size: 1.25rem;
+  color: var(--color-gray-light);
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.services-section {
+  padding: 5rem 0;
+}
+
+.services-detail-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 2.5rem;
+}
+
+.service-detail-card {
+  background-color: var(--color-white);
+  border-radius: 0.5rem;
+  padding: 2.5rem;
+  border: 2px solid var(--color-gray-light);
+  transition: all var(--transition-normal);
+  text-align: center;
+}
+
+.service-detail-card:hover {
+  border-color: var(--color-primary);
+  box-shadow: 0 10px 30px rgba(13, 82, 235, 0.15);
+  transform: translateY(-5px);
+}
+
+.service-icon {
+  font-size: 4rem;
+  margin-bottom: 1.5rem;
+  display: block;
+}
+
+.service-detail-card h3 {
+  font-size: 1.75rem;
+  margin-bottom: 1rem;
+  color: var(--color-dark);
+}
+
+.service-detail-card p {
+  color: var(--color-gray-mid);
+  line-height: 1.8;
+  margin-bottom: 1.5rem;
+}
+
+.service-detail-card .btn {
+  width: 100%;
+}
+
+@media (max-width: 768px) {
+  .services-detail-grid {
+    gap: 2rem;
+  }
+}
+
+ #btn-rf{
+  margin-top: 10%;
+}
+
+a {
+  color: var(--color-primary);
+  text-decoration: none;
+  transition: color var(--transition-fast);
+}

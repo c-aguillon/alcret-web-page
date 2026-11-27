@@ -1,0 +1,21 @@
+/* Ajustes de publicación estática y accesibilidad. */
+.page-hero { padding-top: 10rem; }
+.navbar-logo { white-space: nowrap; }
+.contact-form-container .form-note { color: var(--color-gray-mid); font-size: .9rem; margin: .75rem 0 1.25rem; }
+.form-input, .form-select, .form-textarea { width: 100%; padding: .85rem 1rem; border: 1px solid #d8d8df; border-radius: .25rem; font: inherit; }
+.form-textarea { resize: vertical; }
+.form-label { display: block; margin-bottom: .4rem; font-weight: 600; }
+.form-group { margin-bottom: 1.1rem; }
+.form-submit { width: 100%; }
+.form-success { display: none; padding: 1rem; margin-top: 1rem; background: #e8f7ee; color: #145c32; border-radius: .25rem; }
+.form-success.visible { display: block; }
+.form-input.error, .form-select.error, .form-textarea.error { border-color: #dc3545; }
+.error-message { display: block; color: #b42318; font-size: .875rem; margin-top: .25rem; }
+.navbar-toggle { color: white; }
+.cotizador-placeholder { min-height: calc(100vh - 200px); display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 5rem 2rem; text-align: center; background: linear-gradient(135deg, var(--color-dark), #1a1a2e); color: var(--color-white); }
+.cotizador-icon { font-size: 8rem; margin-bottom: 2rem; animation: cotizador-pulse 2s infinite; }
+.cotizador-placeholder h1 { color: var(--color-white); margin-bottom: 1.5rem; }
+.cotizador-placeholder p { font-size: 1.25rem; color: var(--color-gray-light); max-width: 600px; margin: 0 auto 2.5rem; }
+@keyframes cotizador-pulse { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: .7; transform: scale(1.05); } }
+.navbar-toggle:focus-visible, a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 3px solid #f2bf45; outline-offset: 3px; }
+@media (max-width: 768px) { .page-hero { padding-top: 8rem; } }
